@@ -2,7 +2,16 @@ venv/
 __pycache__/
 *.pyc
 .env
+
+# User-uploaded resumes and job descriptions
+data/resumes/*
+data/jds/*
+
+# Temporary uploads
 uploads/*
-data/*
+
 .DS_Store
 *.log
+
+.vscode/
+.idea/
