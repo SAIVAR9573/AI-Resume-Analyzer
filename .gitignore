@@ -5,7 +5,7 @@ __pycache__/
 
 # User-uploaded resumes and job descriptions
 data/resumes/*
-data/jds/*
+data/job_descriptions/*
 
 # Temporary uploads
 uploads/*
